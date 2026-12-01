@@ -192,6 +192,10 @@
      "text": "Generation PGM Inc. Canada Marathon Palladium Copper Project to Ontario, Canada. Category A",
      "title": "Generation PGM Inc. Canada Marathon Palladium Copper Project to Ontario, Canada. Category A"
     },
+    "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/category-a-projects-under-consideration-troilus-gold-and-copper-mining-project": {
+     "text": "Troilus Mining Corporation Canada Troilus Gold and Copper Mining Project Category A",
+     "title": "Troilus Mining Corporation Canada Troilus Gold and Copper Mining Project Category A"
+    },
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/category-a-projects-under-consideration-viscaria-copper-iron-project": {
      "text": "Gruvaktiebolaget Viscaria Sweden Gruvaktiebolaget Viscaria's copper-iron project to Kiruna, Sweden. Category A",
      "title": "Gruvaktiebolaget Viscaria Sweden Gruvaktiebolaget Viscaria's copper-iron project to Kiruna, Sweden. Category A"
@@ -207,10 +211,6 @@
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-nokias-deliveries-to-t-mobile-in-the-united-states": {
      "text": "Nokia United States Nokia delivers telecom equipment and related services to T-Mobile, United States. The credit guaranteed by Finnvera amounts to USD 1 billion. Guaranteed transactions",
      "title": "Nokia United States Nokia delivers telecom equipment and related services to T-Mobile, United States. The credit guaranteed by Finnvera amounts to USD 1 billion. Guaranteed transactions"
-    },
-    "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-nokias-deliveries-to-turk-telekom": {
-     "text": "Nokia Türkiye Nokia delivers fixed network and mobile network telecommunication equipment and related services to Türkiye with Finnvera’s export credit guarantee. Guaranteed transactions",
-     "title": "Nokia Türkiye Nokia delivers fixed network and mobile network telecommunication equipment and related services to Türkiye with Finnvera’s export credit guarantee. Guaranteed transactions"
     },
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-royal-caribbean-groups-icon-5-cruise-ship-to-be-built-in-turku": {
      "text": "Meyer Turku Oy Cayman Islands Finnvera has granted Royal Caribbean Group a buyer credit guarantee that enables building of Icon 5 cruise ship in Meyer Turku shipyard Guaranteed transactions",
@@ -238,6 +238,7 @@
     }
    },
    "order": [
+    "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/category-a-projects-under-consideration-troilus-gold-and-copper-mining-project",
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-nokias-deliveries-to-rakuten-mobile-in-japan",
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/category-a-projects-under-consideration-viscaria-copper-iron-project",
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-wartsilas-deliveries-to-the-united-states",
@@ -248,8 +249,7 @@
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-wartsilas-deliveries-to-colombia",
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnveras-buyer-credit-guarantee-to-royal-caribbean-group-enables-building-of-icon-4-cruise-ship-in",
     "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-metsos-deliveries-to-ukraine",
-    "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-nokias-deliveries-to-t-mobile-in-the-united-states",
-    "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-nokias-deliveries-to-turk-telekom"
+    "https://www.finnvera.fi/eng/export-and-internationalisation/finnvera-as-an-export-finance-provider/guaranteed-transactions/finnvera-guarantees-nokias-deliveries-to-t-mobile-in-the-united-states"
    ]
   },
   "fin_news": {
@@ -261,10 +261,6 @@
     "https://www.finnvera.fi/eng/finnvera/newsroom/articles/countries-and-markets-32026-tales-of-a-thousand-and-one-nights-one-conflict-many-economic-stories": {
      "text": "Articles Published date 25.11.2026 Countries and markets 3/2026: Tales of a Thousand and One Nights – one conflict, many economic stories The Middle East is known for the tales of a thousand and one nights. There is also more than one story to tell about the region’s economy: the effects of the same conflict and countries’ ability to cope with a challenging operating environment vary consid... Read more",
      "title": "Articles Published date 25.11.2026 Countries and markets 3/2026: Tales of a Thousand and One Nights – one conflict, many economic stories The Middle East is known for the tales of a thousand and one nights. There is also more than one story to tell about the region’s economy: the effects of the same conflict and countries’ ability to cope with a challenging operating environment vary consid... Read more"
-    },
-    "https://www.finnvera.fi/eng/finnvera/newsroom/articles/small-amounts-of-financing-significant-impact-finnveras-loan-for-microenterprise-growth-reached-345": {
-     "text": "Articles Published date 09.09.2026 Small amounts of financing, significant impact: Finnvera’s Loan for Microenterprise Growth reached 345 businesses The Loan for Microenterprise Growth, reopened by Finnvera for applications at the beginning of February 2026, has demonstrated a clear demand for financing among small businesses. During its first six months alone, the loan helped hundreds of microenterpr... Read more",
-     "title": "Articles Published date 09.09.2026 Small amounts of financing, significant impact: Finnvera’s Loan for Microenterprise Growth reached 345 businesses The Loan for Microenterprise Growth, reopened by Finnvera for applications at the beginning of February 2026, has demonstrated a clear demand for financing among small businesses. During its first six months alone, the loan helped hundreds of microenterpr... Read more"
     },
     "https://www.finnvera.fi/eng/finnvera/newsroom/news/finnvera-and-the-european-commission-sign-agreement-enabling-eur-240-million-in-financing-for": {
      "text": "News Published date 27.10.2026 Finnvera and the European Commission sign agreement enabling EUR 240 million in financing for Ukraine’s reconstruction Finnvera and the European Commission signed the SISU guarantee agreement on 27 October 2026, enabling up to EUR 240 million in financing for investments that strengthen Ukraine’s critical infrastructure. The agreement will improve opportunities for Finnis... Read more",
