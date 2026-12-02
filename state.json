@@ -81,6 +81,15 @@
     "diarienummer": "1994-2026",
     "forst_sedd": "2026-11-11",
     "namn": "Viscaria Kiruna AB"
+   },
+   "2134-2026": {
+    "ankomstDatum": "2026-11-30",
+    "beskrivning": "Samråd Mausjaur sameby och Viscaria Arvidsjaur AB",
+    "beslutsDatum": "",
+    "beslutsTyp": "Andra typer av ärendeutgång",
+    "diarienummer": "2134-2026",
+    "forst_sedd": "2026-12-02",
+    "namn": "Viscaria Arvidsjaur AB"
    }
   },
   "initierad": true
@@ -352,6 +361,6 @@
   },
   "initierad": true
  },
- "senast_kontrollerad": "2026-12-01",
+ "senast_kontrollerad": "2026-12-02",
  "version": 1
 }
