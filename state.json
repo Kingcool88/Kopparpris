@@ -41,7 +41,7 @@
     "ankomstDatum": "2026-08-11",
     "beskrivning": "Undersökningstillstånd för Viscaria nr 124, Kiruna kommun",
     "beslutsDatum": "",
-    "beslutsTyp": "",
+    "beslutsTyp": "Beviljat",
     "diarienummer": "1496-2026",
     "forst_sedd": "2026-10-01",
     "namn": "Viscaria Kiruna AB"
@@ -362,6 +362,6 @@
   },
   "initierad": true
  },
- "senast_kontrollerad": "2026-12-09",
+ "senast_kontrollerad": "2026-12-10",
  "version": 1
 }
