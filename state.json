@@ -257,15 +257,16 @@
     "status": "Avslutat"
    },
    "3567-2026": {
-    "beslutsdatum": "",
+    "beslutsdatum": "2026-12-18",
     "case_id": "5420449",
     "datum": "2026-03-03",
     "forst_sedd": "2026-10-01",
     "handlingar": [
-     "3567-2026-1"
+     "3567-2026-1",
+     "3567-2026-2"
     ],
     "rubrik": "Arbetsplan för bearbetningskoncessionerna Viscaria K nr 3, 4 och 7, Kiruna kommun",
-    "status": "Handläggning"
+    "status": "Avslutat"
    },
    "4209-2026": {
     "beslutsdatum": "",
